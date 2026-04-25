@@ -1,0 +1,7 @@
+sudo mysqld_safe &
+
+sudo php-fpm
+Qiu7Yt
+sudo nginx
+
+sudo mariadb-install-db --user=mysql --basedir=/usr --datadir=/var/lib/mysql
